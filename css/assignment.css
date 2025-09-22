@@ -1,0 +1,158 @@
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.hero {
+    height: 100vh;
+    background: url('../images/hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+} 
+
+.hero h1{
+    font-size: 70px;
+}
+.service i{
+    border: solid #0078ff 10px;
+    border-radius: 50%;
+    transition: ease 0.5s;
+}
+
+.service i:hover{
+    background-color: #0078ff;
+    border: solid #b6d8ff 10px ;
+    color: white;
+}
+
+.stat{
+    background-image: url(../images/counters-bg.jpg);
+    background-attachment: fixed;
+    color: white;
+}
+.item img{
+    transition: ease 0.7s;
+}
+.item img:hover{
+    scale:130%
+}
+
+.slider{
+    background-image: url(../images/overlay-bg.jpg);
+    background-attachment: fixed;
+}
+
+.messagep{
+    font-family: 'Noto Sans', sans-serif;
+    color: grey;
+}
+.Mycard .bottom .bg-primary{
+    top: 265px;
+    right: 170px;
+}
+
+.Mycard .footer img{
+    width: 30px;
+}
+
+.messages{
+    background-image: url(../images/overlay-bg.jpg);
+    background-attachment: fixed;
+}
+
+.brands i{
+    border: solid #0078ff 3px;
+    border-radius: 50%;
+    transition: ease 0.5s;
+    padding: 15px 10px; 
+}
+
+.brands i:hover{
+    background-color: #0078ff;
+    border: solid #b6d8ff 3px ;
+    color: white;
+}
+
+.nav-item a::before {
+    content: '';
+    position: absolute;
+    left: 10%; 
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background: white;
+    transition: width 0.4s ease;
+}
+
+.nav-item a:hover::before {
+    width: 60%; 
+}
+
+.lined::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 3px;
+    width: 90px;
+    background-color: #0078ff;
+}
+
+.mlined::after{
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 630px;
+    height: 3px;
+    width: 30px;
+    background-color: #0078ff;
+}
+
+input{
+    height: 40px;
+    border: grey solid 1px;
+}
+
+textarea{
+    height: 150px;
+    border: grey solid 1px;
+}
+
+.carousel-indicators [data-bs-target]{
+    width: 12px;
+    height: 12px;
+}
+
+
+.progress {
+    background-color: #eee;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 25px;
+  }
+  
+  .progress-bar {
+    background-color: #222; /* dark bar */
+    color: #fff;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    height: 100%;
+    font-size: 14px;
+  }
+  
+  .progress-text {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .label {
+    text-align: left;
+  }
+  
+  .percent {
+    text-align: right;
+  }
+  

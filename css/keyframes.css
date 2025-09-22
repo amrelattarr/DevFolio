@@ -1,0 +1,341 @@
+.hero h3::after{
+    content: "";
+    animation: typing 10s linear 0s infinite;
+}
+
+@keyframes typing{
+    0% {
+        content: "p";
+    }
+    1% {
+        content: "p";
+    }
+    2% {
+        content: "ph";
+    }
+    3% {
+        content: "pho";
+    }
+    4% {
+        content: "photo";
+    }
+    5% {
+        content: "photog";
+    }
+    6% {
+        content: "photogr";
+    }
+    7% {
+        content: "photogra";
+    }
+    8% {
+        content: "photograp";
+    }
+    9% {
+        content: "photograph";
+    }
+    10% {
+        content: "photographe";
+    }
+    11% {
+        content: "photographer";
+    }
+    12% {
+        content: "photographe";
+    }
+    13% {
+        content: "photograph";
+    }
+    14% {
+        content: "photograp";
+    }
+    15% {
+        content: "photogra";
+    }
+    16% {
+        content: "photogr";
+    }
+    17% {
+        content: "photog";
+    }
+    18% {
+        content: "photo";
+    }
+    19% {
+        content: "phot";
+    }
+    20% {
+        content: "pho";
+    }
+    21% {
+        content: "ph";
+    }
+    22% {
+        content: "p";
+    }
+    23% {
+        content: "|";
+    }
+    24% {
+        content: "|";
+    }
+    25% {
+        content: "|";
+    }
+    26% {
+        content: "d";
+    }
+    27% {
+        content: "de";
+    }
+    28% {
+        content: "des";
+    }
+    29% {
+        content: "desi";
+    }
+    30% {
+        content: "desig";
+    }
+    31% {
+        content: "design";
+    }
+    32% {
+        content: "designe";
+    }
+    33% {
+        content: "designer";
+    }
+    34% {
+        content: "designe";
+    }
+    35% {
+        content: "design";
+    }
+    36% {
+        content: "desig";
+    }
+    37% {
+        content: "desi";
+    }
+    38% {
+        content: "des";
+    }
+    39% {
+        content: "de";
+    }
+    40% {
+        content: "dev";
+    }
+    41% {
+        content: "deve";
+    }
+    42% {
+        content: "devel";
+    }
+    43% {
+        content: "develo";
+    }
+    44% {
+        content: "develop";
+    }
+    45% {
+        content: "develope";
+    }
+    46% {
+        content: "developer";
+    }
+    47% {
+        content: "developer";
+    }
+    48% {
+        content: "developer";
+    }
+    49% {
+        content: "develope";
+    }
+    50% {
+        content: "develop";
+    }
+    51% {
+        content: "develo";
+    }
+    52% {
+        content: "devel";
+    }
+    53% {
+        content: "deve";
+    }
+    54% {
+        content: "dev";
+    }
+    55% {
+        content: "de";
+    }
+    56% {
+        content: "d";
+    }
+    57% {
+        content: "|";
+    }
+    58% {
+        content: "f";
+    }
+    59% {
+        content: "fr";
+    }
+    60% {
+        content: "fre";
+    }
+    61% {
+        content: "free";
+    }
+    62% {
+        content: "freel";
+    }
+    63% {
+        content: "freela";
+    }
+    64% {
+        content: "freelan";
+    }
+    65% {
+        content: "freelanc";
+    }
+    66% {
+        content: "freelance";
+    }
+    67% {
+        content: "freelancer";
+    }
+    68% {
+        content: "freelancer";
+    }
+    69% {
+        content: "freelance";
+    }
+    70% {
+        content: "freelanc";
+    }
+    71% {
+        content: "freelan";
+    }
+    72% {
+        content: "freela";
+    }
+    73% {
+        content: "freel";
+    }
+    74% {
+        content: "free";
+    }
+    75% {
+        content: "fre";
+    }
+    76% {
+        content: "fr";
+    }
+    78% {
+        content: "f";
+    }
+    79% {
+        content: "|";
+    }
+    100%{
+        content: "|";
+    }
+}
+
+.counter-450::after {
+    content: "0";
+    animation: count450 0.5s linear forwards;
+}
+@keyframes count450 {
+    0% { content: "0"; }
+    2% { content: "10"; }
+    4% { content: "20"; }
+    6% { content: "30"; }
+    8% { content: "40"; }
+    10% { content: "50"; }
+    12% { content: "60"; }
+    14% { content: "70"; }
+    16% { content: "80"; }
+    18% { content: "90"; }
+    20% { content: "100"; }
+    24% { content: "120"; }
+    28% { content: "140"; }
+    32% { content: "160"; }
+    36% { content: "180"; }
+    40% { content: "200"; }
+    44% { content: "220"; }
+    48% { content: "240"; }
+    52% { content: "260"; }
+    56% { content: "280"; }
+    60% { content: "300"; }
+    64% { content: "320"; }
+    68% { content: "340"; }
+    72% { content: "360"; }
+    76% { content: "380"; }
+    80% { content: "400"; }
+    84% { content: "420"; }
+    88% { content: "440"; }
+    92% { content: "445"; }
+    96% { content: "448"; }
+    100% { content: "450"; }
+}  
+
+.counter-25::after{
+    content: "0";
+    animation: count25 0.5s linear forwards;
+}
+@keyframes count25 {
+    0%   { content: "0"; }
+    10%  { content: "3"; }
+    20%  { content: "6"; }
+    30%  { content: "9"; }
+    40%  { content: "12"; }
+    50%  { content: "15"; }
+    60%  { content: "18"; }
+    70%  { content: "21"; }
+    80%  { content: "23"; }
+    90%  { content: "24"; }
+    100% { content: "25"; }
+}
+
+.counter-550::after{
+    content: "0";
+    animation: count550 0.5s linear forwards;
+}
+@keyframes count550 {
+    0%   { content: "0"; }
+    10%  { content: "55"; }
+    20%  { content: "110"; }
+    30%  { content: "165"; }
+    40%  { content: "220"; }
+    50%  { content: "275"; }
+    60%  { content: "330"; }
+    70%  { content: "385"; }
+    80%  { content: "440"; }
+    90%  { content: "495"; }
+    100% { content: "550"; }
+}
+
+.counter-48::after{
+    content: "0";
+    animation: count48 0.5s linear forwards;
+}
+
+@keyframes count48 {
+    0%   { content: "0"; }
+    10%  { content: "5"; }
+    20%  { content: "10"; }
+    30%  { content: "15"; }
+    40%  { content: "20"; }
+    50%  { content: "25"; }
+    60%  { content: "30"; }
+    70%  { content: "35"; }
+    80%  { content: "40"; }
+    90%  { content: "45"; }
+    100% { content: "48"; }
+}
+

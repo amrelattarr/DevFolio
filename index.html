@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/keyframes.css">
+    <link rel="stylesheet" href="css/assignment.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark z-3 w-100 top-0 position-absolute bg-transparent">
+        <div class="container py-3">
+            <a class="navbar-brand fw-medium text-white fs-3" href="#">DevFolio</a>
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link text-white position-relative d-inline-block px-3 fw-medium text-uppercase" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white position-relative d-inline-block px-3 fw-medium text-uppercase" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white position-relative d-inline-block px-3 fw-medium text-uppercase" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-white position-relative d-inline-block px-3 fw-medium text-uppercase" href="#work">Work</a></li>
+                    <li class="nav-item"><a class="nav-link text-white position-relative d-inline-block px-3 fw-medium text-uppercase" href="#blog">Blog</a></li>
+                    <li class="nav-item dropdown px-3 text-uppercase fw-medium">
+                        <a class="nav-link text-white dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Drop Down
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Drop Down 1</a></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="#">Deep Drop Down</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Deep Drop Down</a></li>
+                                    <li><a class="dropdown-item" href="#">Deep Drop Down</a></li>
+                                    <li><a class="dropdown-item" href="#">Deep Drop Down</a></li>
+                                    <li><a class="dropdown-item" href="#">Deep Drop Down</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="dropdown-item" href="#">Drop Down 2</a></li>
+                            <li><a class="dropdown-item" href="#">Drop Down 3</a></li>
+                            <li><a class="dropdown-item" href="#">Drop Down 4</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-white position-relative d-inline-block px-3 fw-medium text-uppercase" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div  data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100" >
+
+    <section id="home" class="hero d-flex justify-content-center align-items-center position-relative">
+        <div class="overlay position-absolute z-1 bg-black opacity-50 w-100 h-100"></div>
+        <div class="content text-center z-2 ">
+            <h1>I am Morgan Freeman</h1>
+            <h3 class="fs-1"></h3>
+        </div>
+    </section>
+
+    <section id="about" class="about container py-5 ">
+        <div class="row p-5 bg-white shadow justify-content-center align-items-center">
+            <div class="left col-sm-12 col-lg-6">
+                <div class="top row">
+                    <div class="tleft col-sm-12 col-lg-6">
+                        <img src="images/testimonial-2.jpg" alt="">
+                    </div>
+                    <div class="tright col-sm-12 col-lg-6">
+                        <p><span class="fw-bolder">Name:</span> Morgan Freeman</p>
+                        <p><span class="fw-bolder">Profile:</span> full stack developer</p>
+                        <p><span class="fw-bolder">Email:</span> contact@example.com</p>
+                        <p><span class="fw-bolder">Phone:</span> (617) 557-0089</p>
+                    </div>
+                </div>
+                <div class="bottom">
+                    <h5>Skill</h5>
+                    <p>HTML 85%</p>
+                    <div class="progress mb-3" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 95%;">
+                        </div>
+                    </div>
+                    <p>CSS3 75%</p>
+                    <div class="progress mb-3" role="progressbar" aria-label="Basic example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <p>PHP 50%</p>
+                    <div class="progress mb-3" role="progressbar" aria-label="Basic example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 50%"></div>
+                    </div>
+                    <p>JAVASCRIPT 90%</p>
+                    <div class="progress mb-3" role="progressbar" aria-label="Basic example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 90%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="right col-sm-12 col-lg-6">
+                <h3 class="lined position-relative ">About me</h3>
+                <p class="fs-5 pt-2 messagep">Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Nulla porttitor accumsan tincidunt.</p>
+                <p class="fs-5 messagep">Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vivamus suscipit tortor eget felis porttitor volutpat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. porttitor at sem.</p>
+                <p class="fs-5 messagep">Nulla porttitor accumsan tincidunt. Quisque velit nisi, pretium ut lacinia in, elementum id enim. Nulla porttitor accumsan tincidunt. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Services" class="services container text-center py-5">
+        <h3>SERVICES</h3>
+        <p class="mlined position-relative">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        <div class="row gx-5 gy-5">
+            <div class="service col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow p-5 rounded-3">
+                    <i class="fa-solid fa-briefcase fa-2x p-4 "></i>
+                    <p class="fw-bolder fs-5 text-uppercase">Web Design</p>
+                    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                </div>
+            </div>
+            <div class="service col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow p-5 rounded-3">
+                    <i class="fa-solid fa-list-check fa-2x p-4"></i>
+                    <p class="fw-bolder fs-5 text-uppercase">Web Development</p>
+                    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                </div>
+            </div>
+            <div class="service col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow p-5 rounded-3">
+                    <i class="fa-solid fa-chart-simple fa-2x p-4"></i>
+                    <p class="fw-bolder fs-5 text-uppercase">photography</p>
+                    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                </div>
+            </div>
+            <div class="service col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow p-5 rounded-3">
+                    <i class="fa-solid fa-binoculars fa-2x p-4"></i>
+                    <p class="fw-bolder fs-5 text-uppercase">responsive design</p>
+                    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                </div>
+            </div>
+            <div class="service col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow p-5 rounded-3">
+                    <i class="fa-regular fa-sun fa-2x p-4"></i>
+                    <p class="fw-bolder fs-5 text-uppercase">graphic design</p>
+                    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                </div>
+            </div>
+            <div class="service col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow p-5 rounded-3">
+                    <i class="fa-solid fa-calendar-days fa-2x p-4"></i>
+                    <p class="fw-bolder fs-5 text-uppercase">marketing services</p>
+                    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni adipisci eaque autem fugiat! Quia, provident vitae! Magni tempora perferendis eum non provident.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stat container-fluid justify-content-around py-5 d-flex text-center position-relative">
+        <div class="overlay position-absolute z-1 bg-primary opacity-75 w-100 h-100 top-0"></div>
+        <div class="quarter z-2">
+            <i class="fa-solid fa-check"></i>
+            <p class="fs-5 counter-450"></p>
+            <p class="text-uppercase">works completed</p>
+        </div>
+        <div class="quarter z-2">
+            <i class="fa-regular fa-file-lines"></i>
+            <p class="fs-5 counter-25"></p>
+            <p class="text-uppercase">years of experience</p>
+        </div>
+        <div class="quarter z-2">
+            <i class="fa-solid fa-users"></i>
+            <p class="fs-5 counter-550"></p>
+            <p class="text-uppercase">total clients</p>
+        </div>
+        <div class="quarter z-2">
+            <i class="fa-solid fa-award"></i>
+            <p class="fs-5 counter-48"></p>
+            <p class="text-uppercase">award win</p>
+        </div>
+    </section>
+
+    <section id="work" class="portfolio container py-5 ">
+        <h3 class="text-uppercase text-center fw-bolder fs-1">portfolio</h3>
+        <p class="text-center mlined position-relative">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        <div class="row g-4 py-5">
+            <div class="item col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow">
+                    <div class="top overflow-hidden">
+                        <img class="w-100" src="images/work-1.jpg" alt="">
+                    </div>
+                    <div class="bottom p-3 d-flex justify-content-between align-items-center">
+                        <div class="left">
+                            <p class="fw-bolder">Lorem ipsum dolor</p>
+                            <p><span class="text-primary">Web Design </span>/ 18 sep. 2018</p>
+                        </div>
+                        <div class="right">
+                            <i class="fa-solid fa-plus fa-xl text-primary px-2 py-3 border-2 border-primary rounded-circle border"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow">
+                    <div class="top overflow-hidden">
+                        <img class="w-100" src="images/work-2.jpg" alt="">
+                    </div>
+                    <div class="bottom p-3 d-flex justify-content-between align-items-center">
+                        <div class="left">
+                            <p class="fw-bolder">Lorem ipsum dolor</p>
+                            <p><span class="text-primary">Web Design </span>/ 18 sep. 2018</p>
+                        </div>
+                        <div class="right">
+                            <i class="fa-solid fa-plus fa-xl text-primary px-2 py-3 border-2 border-primary rounded-circle border"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow">
+                    <div class="top overflow-hidden">
+                        <img class="w-100" src="images/work-3.jpg" alt="">
+                    </div>
+                    <div class="bottom p-3 d-flex justify-content-between align-items-center">
+                        <div class="left">
+                            <p class="fw-bolder">Lorem ipsum dolor</p>
+                            <p><span class="text-primary">Web Design </span>/ 18 sep. 2018</p>
+                        </div>
+                        <div class="right">
+                            <i class="fa-solid fa-plus fa-xl text-primary px-2 py-3 border-2 border-primary rounded-circle border"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow">
+                    <div class="top overflow-hidden">
+                        <img class="w-100" src="images/work-4.jpg" alt="">
+                    </div>
+                    <div class="bottom p-3 d-flex justify-content-between align-items-center">
+                        <div class="left">
+                            <p class="fw-bolder">Lorem ipsum dolor</p>
+                            <p><span class="text-primary">Web Design </span>/ 18 sep. 2018</p>
+                        </div>
+                        <div class="right">
+                            <i class="fa-solid fa-plus fa-xl text-primary px-2 py-3 border-2 border-primary rounded-circle border"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow">
+                    <div class="top overflow-hidden">
+                        <img class="w-100" src="images/work-5.jpg" alt="">
+                    </div>
+                    <div class="bottom p-3 d-flex justify-content-between align-items-center">
+                        <div class="left">
+                            <p class="fw-bolder">Lorem ipsum dolor</p>
+                            <p><span class="text-primary">Web Design </span>/ 18 sep. 2018</p>
+                        </div>
+                        <div class="right">
+                            <i class="fa-solid fa-plus fa-xl text-primary px-2 py-3 border-2 border-primary rounded-circle border"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item col-sm-12 col-lg-6 col-xl-4">
+                <div class="inner shadow">
+                    <div class="top overflow-hidden">
+                        <img class="w-100" src="images/work-6.jpg" alt="">
+                    </div>
+                    <div class="bottom p-3 d-flex justify-content-between align-items-center">
+                        <div class="left">
+                            <p class="fw-bolder">Lorem ipsum dolor</p>
+                            <p><span class="text-primary">Web Design </span>/ 18 sep. 2018</p>
+                        </div>
+                        <div class="right">
+                            <i class="fa-solid fa-plus fa-xl text-primary px-2 py-3 border-2 border-primary rounded-circle border"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slider container-fluid p-5 position-relative">
+        <div class="overlay position-absolute z-1 bg-primary opacity-75 w-100 h-100 top-0 start-0" ></div>
+        <div id="carouselExampleIndicators" class="carousel slide position-relative py-5 z-2 " data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-indicators ">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="rounded-circle active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" class="rounded-circle" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item text-center text-white active ">
+                    <img src="images/testimonial-2.jpg" class=" rounded-circle" alt="...">
+                    <h3 class="text-uppercase">xavi alonso</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magni est soluta recusandae iure. Commodi, necessitatibus.</p>
+                </div>
+                <div class="carousel-item text-center text-white">
+                    <img src="images/testimonial-4.jpeg" class="rounded-circle" alt="...">
+                    <h3 class="text-uppercase">marta socrate</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odio consequatur, autem ullam suscipit temporibus exercitationem!</p>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <section id="blog" class="blog container py-5">
+        <h3 class="text-uppercase text-center fw-bolder fs-1"> blog</h3>
+        <p class="text-center mlined position-relative">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        <div class="row g-4 py-5">
+            <div class="Mycard col-sm-12 col-md-6 col-xl-4 position-relative ">
+                <div class="inner shadow">
+                <div class="top">
+                    <img src="images/post-1.jpg" class="w-100">
+                </div>
+                <div class="bottom py-3 px-4">
+                    <p class="bg-primary text-uppercase w-25 text-center position-absolute text-white">Travel</p>
+                    <p class="fw-bolder">See more ideas about Travel</p>
+                    <p>Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</p>
+                </div>
+                <div class="footer d-flex align-items-center justify-content-between px-3 bg-body-tertiary">
+                    <div class="left">
+                        <p><img src="images/testimonial-2.jpg" class="rounded-circle "> Morgan Freeman</p>
+                    </div>
+                    <div class="right">
+                        <p><i class="fa-regular fa-clock"></i> 10 mins</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="Mycard col-sm-12 col-md-6 col-xl-4 position-relative ">
+                <div class="inner shadow">
+                <div class="top">
+                    <img src="images/post-2.jpg" class="w-100">
+                </div>
+                <div class="bottom py-3 px-4">
+                    <p class="bg-primary text-uppercase w-25 text-center position-absolute text-white ">web design</p>
+                    <p class="fw-bolder">See more ideas about Travel</p>
+                    <p>Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</p>
+                </div>
+                <div class="footer d-flex align-items-center justify-content-between px-3 bg-body-tertiary">
+                    <div class="left">
+                        <p><img src="images/testimonial-2.jpg" class="rounded-circle "> Morgan Freeman</p>
+                    </div>
+                    <div class="right">
+                        <p><i class="fa-regular fa-clock"></i> 10 mins</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="Mycard col-sm-12 col-md-6 col-xl-4 position-relative ">
+                <div class="inner shadow">
+                <div class="top">
+                    <img src="images/post-3.jpg" class="w-100">
+                </div>
+                <div class="bottom py-3 px-4">
+                    <p class="bg-primary text-uppercase w-25 text-center position-absolute text-white">Web design</p>
+                    <p class="fw-bolder">See more ideas about Travel</p>
+                    <p>Proin eget tortor risus. Pellentesque in ipsum id orci porta dapibus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</p>
+                </div>
+                <div class="footer d-flex align-items-center justify-content-between px-3 bg-body-tertiary">
+                    <div class="left">
+                        <p><img src="images/testimonial-2.jpg" class="rounded-circle "> Morgan Freeman</p>
+                    </div>
+                    <div class="right">
+                        <p><i class="fa-regular fa-clock"></i> 10 mins</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="messages container-fluid p-5 position-relative">
+        <div class="overlay position-absolute z-1 bg-primary opacity-75 w-100 h-100 top-0 start-0"></div>
+        <div class="message container bg-white m-5 position-relative z-2">
+            <div class="row g-5">
+                <div class="left col-sm-12 col-lg-6">
+                    <p class="fw-medium lined position-relative fs-2">Send Message</p>
+                    <form action="submit" class="text-center">
+                        <input class="w-100 m-2" type="text" name="name" id="name" placeholder="Your Name">
+                        <input class="w-100 m-2" type="email" name="email" id="email" placeholder="Your Email">
+                        <input class="w-100 m-2" type="text" name="subject" id="subject" placeholder="Subject">
+                        <textarea class="w-100 m-2 " name="message" id="meassage">Message</textarea>
+                        <button class="btn btn-primary text-center m-3 p-2 rounded-5">Send Message</button>
+                    </form> 
+                </div>
+                <div class="right col-sm-12 col-lg-6">
+                    <p class="fw-medium lined position-relative fs-2">Get in Touch</p>
+                    <p class="messagep fs-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis dolorum dolorem soluta quidem expedita aperiam aliquid at. Totam magni ipsum suscipit amet? Autem nemo esse laboriosam ratione nobis mollitia inventore?</p>
+                    <ul class=" list-unstyled text-black ">
+                        <li class="d-flex">
+                            <i class="fa-solid fa-location-dot text-primary p-1"></i>
+                            <p class="mx-2">329 WASHINGTON ST BOSTON, MA 02108</p>
+                        </li>
+                        <li class="d-flex">
+                            <i class="fa-solid fa-mobile-phone text-primary p-1"></i>
+                            <p class="mx-2">(617) 557-0089</p>
+                        </li>
+                        <li class="d-flex">
+                            <i class="fa-solid fa-envelope text-primary p-1"></i>
+                            <p class="mx-2">contact@example.com</p>
+                        </li>
+                    </ul>
+                    <ul class=" brands list-unstyled text-black d-flex">
+                        <i class="fa-lg m-2 fa-brands fa-facebook"></i>
+                        <i class="fa-lg m-2 fa-brands fa-instagram"></i>
+                        <i class="fa-lg m-2 fa-brands fa-twitter"></i>
+                        <i class="fa-lg m-2 fa-brands fa-linkedin"></i>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="copyrights bg-primary text-center text-white pt-4 pb-1">
+        <p><i class="fa-regular fa-copyright"></i> Copyright <span class="fw-bolder">DevFolio</span> . All Rights Reserved</p>
+        <p>Designed by BootstrapMade</p>
+    </section>
+
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
